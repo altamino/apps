@@ -1,0 +1,29 @@
+{
+    "iOS": {
+        "dev": {
+            "v": "2026.12.03",
+            "url": "https://github.com/altamino/apps/releases/download/2026.12.03/AltAmino.DEV.ipa"
+        },
+        "prod": {
+            "v": "2026.12.03",
+            "url": "https://github.com/altamino/apps/releases/download/2026.12.03/AltAmino.ipa"
+        },
+        "store": {
+            "v": null,
+            "url": null
+        }
+    },
+    "Android": {
+        "prod": {
+            "v": "2026.11.23",
+            "url": "https://github.com/altamino/apps/releases/download/2026.11.23/AltAmino.apk"
+        },
+        "dev": {
+            "v": "2026.11.23",
+            "url": "https://github.com/altamino/apps/releases/download/2026.11.23/AltAmino.apk"
+        },
+        "store": {
+            "url": "https://play.google.com/store/apps/details?id=com.altamino.amino.master&pcampaignid=web_share"
+        }
+    }
+}
