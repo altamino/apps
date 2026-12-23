@@ -1,12 +1,12 @@
 {
     "iOS": {
         "dev": {
-            "v": "2026.12.11",
-            "url": "https://github.com/altamino/apps/releases/download/2026.12.11/AltAmino.DEV.ipa"
+            "v": "2026.12.23",
+            "url": "https://github.com/altamino/apps/releases/download/2026.12.23/AltAmino.DEV.ipa"
         },
         "prod": {
-            "v": "2026.12.11",
-            "url": "https://github.com/altamino/apps/releases/download/2026.12.11/AltAmino.ipa"
+            "v": "2026.12.23",
+            "url": "https://github.com/altamino/apps/releases/download/2026.12.23/AltAmino.ipa"
         },
         "store": {
             "url": null
