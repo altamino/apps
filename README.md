@@ -1,5 +1,7 @@
 # AltAmino Applications
 
+Mainly serves a purpose of uploading APK, IPA of both clients and AltTeam. And also storing up-to-date info for landing page.
+
 ## Requirements
 
 Apple devices:
@@ -8,3 +10,4 @@ Apple devices:
 
 Android:
 - 7.0+, armeabi-v7a or arm64-v8a support (check this using Aida64 for Android).
+
