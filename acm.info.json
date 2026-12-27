@@ -2,11 +2,11 @@
     "iOS": {
         "dev": {
             "v": "1.11.0",
-            "url": "https://github.com/altamino/apps/releases/download/atv1.11.0/AltTeam.ipa"
+            "url": "https://github.com/altamino/apps/releases/download/atv1.10.2/AltTeam.ipa"
         },
         "prod": {
             "v": "2026.12.23",
-            "url": "https://github.com/altamino/apps/releases/download/atv1.11.0/AltTeam.ipa"
+            "url": "https://github.com/altamino/apps/releases/download/atv1.10.2/AltTeam.ipa"
         },
         "store": {
             "url": null
@@ -15,11 +15,11 @@
     "Android": {
         "prod": {
             "v": "2026.11.23",
-            "url": "https://github.com/altamino/apps/releases/download/atv1.11.0/AltTeam.apk"
+            "url": "https://github.com/altamino/apps/releases/download/atv1.10.2/AltTeam.apk"
         },
         "dev": {
             "v": "2026.11.23",
-            "url": "https://github.com/altamino/apps/releases/download/atv1.11.0/AltTeamapk"
+            "url": "https://github.com/altamino/apps/releases/download/atv1.10.2/AltTeam.apk"
         },
         "store": {
             "url": null
